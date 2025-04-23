@@ -59,8 +59,9 @@
 * 플레이어가 할 수 있는 행동을 정의
 * 총 쏘기, 점프, 문 열기
 * 단, 기본적인 이동, UI 상호작용은 권장하지 않음
-![[Pasted image 20250422155922.png]]
-![[Pasted image 20250422155917.png]]
+
+![image](https://github.com/user-attachments/assets/ca2c85c0-7630-4546-b578-59ed52fa4dca)
+![image](https://github.com/user-attachments/assets/594da67b-8a7a-45ed-a4b6-4d4eb256dc68)
 
 1. GA가 아닌 GT에도 Input 바인딩을 진행할 수 있다고 함
 2. Task의 연속(후 종료)
